@@ -1,7 +1,7 @@
-"""Three additions from the research plan, on runs that already exist.
+"""Three additions, on runs that already exist.
 
 One: the fixed-fusion baseline the language axis was missing (RRF over all five language lists),
-and the same for the two-channel decision. Two: query-conditioned fusion, the plan's fourth
+and the same for the two-channel decision. Two: query-conditioned fusion, a fourth
 strategy, where out-of-fold predicted per-option gains become per-query fusion weights instead of a
 hard pick. Three: the composed-selectors arm of the joint experiment (each axis's selector picks
 independently, the two picks are applied together) and every learned selector's oracle-agreement

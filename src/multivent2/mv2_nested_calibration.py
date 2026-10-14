@@ -3,7 +3,8 @@
 The older diagnostic tables swept the fraction of escalated test queries. That is useful for separating
 ordering from calibration, but it is not a deployable decision rule because it uses test labels. The
 experiments in this module choose the fraction on a group-disjoint calibration subset of each outer
-training fold, then apply that fixed fraction to the outer test fold.
+training fold, then apply that fixed fraction to the outer test fold. Imported by the table scripts; not run
+directly.
 """
 
 import numpy as np

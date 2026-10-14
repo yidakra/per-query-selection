@@ -1,5 +1,5 @@
 """QPP predictors implemented to match github.com/Narabzad/QPP-4-RAG (querygym/qpp/run_qpp_querygym.py)
-so the RQ2 table is an apples-to-apples comparison with Arabzadeh et al. (2026).
+so the predictor table is an apples-to-apples comparison with Arabzadeh et al. (2026).
 
 Two families, and the split matters for the multimodal argument:
 
@@ -114,7 +114,7 @@ def pre_retrieval_suite(qtokens, stats):
     text channel's documents. `stats` is an Index (below).
 
     These need document-side statistics, so a channel must carry text for them to exist at all. The
-    visual channel does not, which is why the pre-retrieval block of the RQ2 table is per-channel
+    visual channel does not, which is why the pre-retrieval block of the predictor table is per-channel
     rather than global.
     """
     n_docs, total_terms = stats.n_docs, stats.total_terms

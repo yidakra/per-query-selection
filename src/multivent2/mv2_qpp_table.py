@@ -1,4 +1,4 @@
-"""RQ2 baseline table: QPP predictors as routers over the modality-channel cells, laid out like
+"""QPP baseline table: QPP predictors as routers over the modality-channel cells, laid out like
 Arabzadeh et al. (2026) Table 1. Predictor formulas follow github.com/Narabzad/QPP-4-RAG
 (see mv2_qpp_predictors.py).
 
@@ -138,7 +138,7 @@ def main():
                          "features read this text, so variant experiments pass their variant CSV")
     ap.add_argument("--score-depth", type=int, default=None,
                     help="how many top-ranked results the score-only predictors may see, applied to "
-                         "every predictor in the family; the research plan's shallow-evidence "
+                         "every predictor in the family; the shallow-evidence "
                          "ablation varies this. Unset reproduces Table 1 exactly")
     ap.add_argument("--score-run", default=None,
                     help="run JSON whose scores feed the score-only features, replacing the shipped "

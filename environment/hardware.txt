@@ -1,0 +1,11 @@
+Hardware behind the results in results/ablations/
+
+Lab server (all MultiVENT 2.0, MSR-VTT-1kA and MVEB experiments): Ubuntu 24.04, x86_64, NVIDIA A2
+GPUs (16 GB, driver 595.71, CUDA 13.2), shared with other jobs. The selection experiments themselves
+run on CPU from cached ranked lists; the GPU was used for dense retrieval, translation, the query
+rewritings and the local LLM policies (qwen2.5:7b-instruct Q4_K_M served by Ollama).
+HPC cluster (the bge-reranker-v2-m3 pass over the speech and screen-text channels only): one NVIDIA
+A100, 17 min 49 s wall for both channels.
+
+Python 3.10.20 in a uv virtualenv; the package list is pip_freeze.txt (captured 2026-10-13 from the
+environment the final runs used; env/requirements-eval.txt is the installable subset).

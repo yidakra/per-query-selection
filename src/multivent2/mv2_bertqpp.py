@@ -10,7 +10,7 @@ to regress query performance. Two adaptations are needed here and both are state
 
   Document text. The cheap channel is visual and its documents are video, so there is no first-document
   text to pair with the query. The benchmark's shipped captions stand in, the same substitution the RAG
-  arm makes. Without them this predictor could not be run at all, which is itself the RQ4 point.
+  arm makes. Without them this predictor could not be run at all, which is itself the point about predictor availability.
 
 Trained out of fold (5 folds, train on four, predict the held-out one) so the reported numbers carry no
 leakage, matching the protocol used for the analytic predictors. CPU is the default. A GPU run must be

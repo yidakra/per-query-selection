@@ -1,4 +1,4 @@
-"""Does rank correlation predict selection utility? Measured over every row of the RQ2 table.
+"""Does rank correlation predict selection utility? Measured over every row of the predictor table.
 
 QPP has been evaluated by rank correlation for two decades: a predictor is good if its ordering of
 queries matches the ordering by realised effectiveness. Arabzadeh et al. re-purpose predictors as

@@ -1,6 +1,6 @@
 """How accurate must a selector be before acting on it beats the fixed policy?
 
-The centrepiece of the research plan's RQ2: build simulated selectors with controlled
+The error-tolerance question: build simulated selectors with controlled
 error, sweep the error rate, and find where the delivered gain crosses zero. One curve per axis,
 because the axes price mistakes differently: the channel decision escalates a fraction and degrades
 gracefully, while the language and variant decisions commit to one option whose alternatives differ
@@ -25,7 +25,7 @@ _ROOT = os.path.dirname(os.path.dirname(HERE))
 DATA = os.path.join(_ROOT, "data", "multivent2")
 ABL = os.path.join(_ROOT, "results", "ablations")
 
-from mv2_io import load_qrels, load_run  # noqa: E402
+from mv2_io import load_qrels, load_run, load_json  # noqa: E402
 from mv2_ab import per_query_ndcg  # noqa: E402
 from mv2_variant_selection import rrf  # noqa: E402
 
@@ -57,7 +57,7 @@ def axis_matrices():
     out["channel_2ch"] = (np.array(cols).T, 0)
 
     # variant: 31 options from the feature dump, default = original
-    d = json.load(open(os.path.join(ABL, "mv2_variant_features_full.json")))
+    d = load_json(os.path.join(ABL, "mv2_variant_features_full.json"))
     by_q = collections.defaultdict(dict)
     for r in d["rows"]:
         by_q[r["qid"]][r["label"]] = r["ndcg10"]

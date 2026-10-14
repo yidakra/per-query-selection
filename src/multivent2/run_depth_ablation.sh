@@ -1,5 +1,5 @@
 #!/bin/bash
-# Shallow-evidence ablation from the research plan: rerun the score-only family with the top-k
+# Shallow-evidence ablation: rerun the score-only family with the top-k
 # window it may read set to 5, 10, 20, 50, 100 and 1000, symmetric protocol, then per-row inference.
 set -eo pipefail
 cd "$(dirname "$0")/../.." && source .venv-eval/bin/activate

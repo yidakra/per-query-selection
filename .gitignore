@@ -1,32 +1,18 @@
-# --- large / regenerable, NOT version-controlled (see README + repro_log.md to rebuild) ---
-# HF datasets saved-to-disk, encoder checkpoints, videos, manifests, hf_cache (~44 GB)
+# Large or regenerable inputs, not version-controlled
 data/
-# python virtualenv
-.venv-eval/
-# upstream official repo — cloned separately (has its own .git); see README (commit a1c09da)
 external/
-
-# --- caches & verbose logs (regenerable) ---
+.venv-eval/
 *.pt
 *.npy
-runs/**/cache/
-runs/**/paracache/*.pt
 *.log
-# scratch completion markers
-runs/*_DONE
+notes/
 
-# --- python cruft ---
+# Python
 __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
 .DS_Store
 
-# experiment tracking
-runs/wandb/
-wandb/
-.codecarbon.config
-notes/
-
-# generated RAG reports: 1.7 MB of model prose per arm, regenerable from the runs
+# Generated RAG reports: model prose per arm, regenerable from the runs
 results/ablations/rag/reports_n*.jsonl

@@ -10,7 +10,7 @@ fifty, none past a hundred, none missing from the visual list altogether. The ex
 short-range rescue. It re-orders documents the cheap channel had already found and nearly ranked; it
 does not discover documents the cheap channel missed.
 
-That bounds what channel fusion can be expected to do, and it explains the shape of the gains in the RQ2
+That bounds what channel fusion can be expected to do, and it explains the shape of the gains in the predictor
 table. It also disposes of an attractive but wrong intuition about extraction budgets, that the way to
 spend less is to extract only for documents the cheap channel ranks poorly, on the grounds that those
 are the ones needing help. They are not the ones needing help. They are past rescuing.

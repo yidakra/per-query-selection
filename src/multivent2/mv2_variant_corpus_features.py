@@ -16,6 +16,7 @@ import os
 import sys
 import json
 import argparse
+from mv2_io import load_json  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 _ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -36,7 +37,7 @@ def main():
     from mv2_variant_selection import load_pool
     from mv2_qpp_predictors import Index, PRE_RETRIEVAL, pre_retrieval_suite
 
-    src = json.load(open(a.outcome_features))
+    src = load_json(a.outcome_features)
     queries = load_queries(os.path.join(DATA, "multivent_2_test_queries.csv"))
     pool = load_pool(a.variants, a.samples)
 
