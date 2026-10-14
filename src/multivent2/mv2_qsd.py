@@ -16,7 +16,7 @@ spaces and k is the form their post-retrieval variant already uses. And Eq. 5's 
 which makes the prediction scale with neighbour count, so we normalize them (Shepard interpolation);
 the uniform variant of Eq. 7 is reported alongside.
 
-Why this predictor matters for RQ4. Every other pre-retrieval predictor in our table (IDF, ICTF, SCQ,
+Why this predictor matters. Every other pre-retrieval predictor in our table (IDF, ICTF, SCQ,
 SCS) needs corpus term statistics, which do not exist for a visual channel, and all of them score
 tau ~ 0 here. QSD_pre needs no index at all, only historical queries with known effectiveness, so it is
 a pre-retrieval predictor that *is* available in the multimodal setting. If it works where the
@@ -30,7 +30,7 @@ matching every other predictor in our table rather than their absolute-metric ta
 QSD_post (their Eq. 8) needs a trained transformer over the query, its neighbours with their scores, and
 the retrieved documents. It lives in `mv2_qsd_post.py`, because it is a training job rather than a
 closed-form interpolation. Worth reading the two rows together: QSD_post is this predictor plus document
-evidence, and it scores *worse* on both metrics in all three cells, which is the RQ4 boundary reproduced
+evidence, and it scores *worse* on both metrics in all three cells, which is the boundary reproduced
 inside one family instead of across families.
 
   python src/multivent2/mv2_qsd.py

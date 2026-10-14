@@ -1,4 +1,5 @@
-"""Two-stage retrieve-then-rerank cost cascade for MultiVENT 2.0.
+"""Retrieval-outcome features (`FEATURE_ORDER`, `conf_features`) and the retrieve-then-rerank control
+flow they were written for, on MultiVENT 2.0. The paper scripts import the features from here.
 
 Stage 1 (cheap, all videos): tier A dense cosine over video embeddings, then tier B adds a caption
 score over the top-K candidates. Stage 2 (expensive, escalated queries only): score the LLM event

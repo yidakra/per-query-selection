@@ -1,7 +1,7 @@
 """Can pre-retrieval QPP select a *channel*? The per-channel index test.
 
 Arabzadeh et al. (2026, arXiv:2604.22661) find cheap pre-retrieval predictors competitive for choosing
-among query variants. Our RQ2 table finds the same family at tau ~ 0. The related-work section explains
+among query variants. Our predictor table finds the same family at tau ~ 0. The related-work section explains
 the difference structurally: in variant selection the options ARE different query texts, so a query-side
 feature moves as the choice moves; in channel selection the query is fixed, so IDF or SCS is one number
 per query and takes the same value whichever channel is under consideration. Our own table is built that

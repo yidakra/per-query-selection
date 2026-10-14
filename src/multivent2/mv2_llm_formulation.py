@@ -1,4 +1,4 @@
-"""Query-only LLM policy for the formulation decision: the main table's last empty cell.
+"""Query-only LLM policy for the formulation decision.
 
 The LLM sees the query and its thirty-one candidate formulations (the original plus five samples
 from each of six QueryGym methods), numbered, each cut to its first 60 words, and answers with one
@@ -22,7 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from mv2_io import load_qrels, load_queries  # noqa: E402
+from mv2_io import load_qrels, load_queries, load_json  # noqa: E402
 from mv2_qsd import event_groups  # noqa: E402
 from mv2_row_inference import group_stats  # noqa: E402
 from mv2_variant_selection import METHODS, load_pool  # noqa: E402
@@ -86,7 +86,7 @@ def main():
     queries = load_queries(os.path.join(DATA, "multivent_2_test_queries.csv"))
     qrels, _ = load_qrels(os.path.join(DATA, "multivent_2_test_judgments.jsonl"))
     pool = load_pool(os.path.join(DATA, "query_variants.jsonl"), 5)
-    feats = json.load(open(os.path.join(ABL, "mv2_variant_features_full.json")))
+    feats = load_json(os.path.join(ABL, "mv2_variant_features_full.json"))
     nd = {(r["qid"], r["label"]): r["ndcg10"] for r in feats["rows"]}
     labels = labels_for()
     qids = sorted({r["qid"] for r in feats["rows"]})

@@ -1,4 +1,4 @@
-# QPP baselines for routing (RQ2 in full)
+# QPP baselines for routing
 
 > **Protocol update, 6 Aug 2026.** The reported protocol is now symmetric: every row, analytic and
 > learned, chooses its escalation fraction on a group-disjoint inner split
@@ -67,7 +67,7 @@ learn from other queries' labels are affected.
 ## What the table says
 
 **Pre-retrieval QPP does not work here.** Every one of the ten predictors lands at τ ≈ 0 and routes to
-within 0.0005 of either doing nothing or fusing everything. This is the sharpest evidence for RQ1, and it
+within 0.0005 of either doing nothing or fusing everything. This is the sharpest evidence that corpus statistics do not select here, and it
 diverges from Arabzadeh et al., who find cheap pre-retrieval predictors competitive in text RAG.
 
 The rows above are computed against a single lexical index, over the ASR transcripts, which on its own
@@ -83,7 +83,7 @@ distributions on the same event-grouped folds. Stacked on top of those score fea
 So the null is not an indexing artifact. Corpus term statistics describe how hard a query looks against a
 collection. Which *evidence source* will answer it is not a property of the query's vocabulary. Variant
 selection differs in exactly the way that matters, since there the options are competing texts and how a
-text sits against the collection is what these predictors were built to measure. See RQ4.
+text sits against the collection is what these predictors were built to measure. See the QSD_pre section below.
 
 An earlier draft of this section argued the null was structural, that a query-side feature is constant
 across channels because the query never changes. That is wrong once per-channel indices exist. Do not
@@ -139,7 +139,7 @@ Implementation in `src/multivent2/mv2_qsd.py`. Two documented deviations: we tak
 than everything inside a distance threshold γ, since a fixed γ transfers badly across embedding spaces,
 and we normalise the weights, since Eq. 5 as written scales with neighbour count.
 
-This predictor is interesting for RQ4 before any number is computed. Every other pre-retrieval predictor
+This predictor is interesting before any number is computed. Every other pre-retrieval predictor
 needs corpus term statistics, which do not exist for a visual channel. QSD_pre needs no index at all,
 only historical queries with known effectiveness, so it *is* available in a multimodal setting. The
 boundary is therefore not pre-retrieval versus post-retrieval but whether a predictor needs
@@ -183,7 +183,7 @@ measures duplicate detection.
 The correction is narrower than it first looks. The
 six cells behind the heterogeneity law (MultiVENT v1, MSR-VTT) were checked with the same construction
 and every query there is already its own event group (259/259 and 995/995), so GroupKFold reduces to
-KFold and those numbers stand unchanged (`src/evaluation/router_event_groups.py`). MultiVENT v1 gives
+KFold and those numbers stand unchanged. MultiVENT v1 gives
 each event ~9.24 relevant videos but only one query; MultiVENT 2.0 gives it several phrasings. The
 leakage is a property of that one benchmark's query construction, not of the routing method, and it is
 worth a sentence in the setup section rather than a caveat on the results.

@@ -5,6 +5,8 @@ is repeated, which isolates assignment sensitivity from generation variance. The
 be either a same-family capacity check (Qwen2.5 7B) or a cross-family judge (Gemma 3). The paper's
 downstream claim depends on routed versus best-fixed differences under both grounding rules, so those
 are the only two policies compared here.
+
+  python src/multivent2/mv2_rag_judge_compare.py --judge-tag qwen7b --model qwen2.5:7b-instruct
 """
 
 import argparse

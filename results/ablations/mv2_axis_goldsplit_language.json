@@ -1,11 +1,11 @@
 {
   "axis": "language",
   "options": {
-    "en": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3.json",
-    "zh": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_qzh.json",
-    "ko": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_qko.json",
-    "ru": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_qru.json",
-    "ar": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_qar.json"
+    "en": "data/multivent2/asr_dense_bge-m3.json",
+    "zh": "data/multivent2/asr_dense_bge-m3_qzh.json",
+    "ko": "data/multivent2/asr_dense_bge-m3_qko.json",
+    "ru": "data/multivent2/asr_dense_bge-m3_qru.json",
+    "ar": "data/multivent2/asr_dense_bge-m3_qar.json"
   },
   "default": "en",
   "seeds": 5,

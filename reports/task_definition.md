@@ -2,7 +2,7 @@
 
 What this project evaluates, on which data, with which judgments and under which protocol. It is
 written to be read on its own, without the evidence file. Every number here is reproducible from the
-committed artifacts; `reports/evidence.md` is the source of record for results.
+committed artifacts (the MSR-VTT check also needs the Q2E repository, see `README.md`); `reports/evidence.md` is the source of record for results.
 
 ## What the benchmark measures
 
@@ -22,7 +22,7 @@ well and still select badly.
 | Task | Options per query | Default it must beat | Collection |
 |---|---|---|---|
 | Evidence channel | Speech transcript, on-screen text, and their fusion | Best fixed channel policy, chosen offline | MultiVENT 2.0 |
-| Query variant | The user's query plus 30 rewritings, 31 in total | The user's original query | MultiVENT 2.0 |
+| Query formulation | The user's query plus 30 rewritings, 31 in total | The user's original query | MultiVENT 2.0 |
 | Query language | English, Chinese, Korean, Russian, Arabic | Asking in English | MultiVENT 2.0 |
 | Retrieval system | Two finished first-stage systems | The better system overall | MVEB, 7 pools |
 
@@ -77,20 +77,21 @@ The same protocol applies to every predictor and every task.
 Eleven pre-retrieval predictors from corpus term statistics, ten score-only post-retrieval
 predictors, a clarity variant over document text, a supervised cross-encoder and bi-encoder, and a
 ridge over cheap retrieval-outcome features. A zero-shot language model reading only the query text
-is evaluated as a further selector on the channel and language tasks.
+is evaluated as a further selector on all three MultiVENT tasks.
 
 ## Artifacts and formats
 
 Ranked lists are JSON objects mapping a query id to a mapping of document id to score. Per-task
 results, including every predictor's routed score, its correlation and its test outcome, are the
-JSON files under `results/ablations/`, each with a markdown twin for reading. Large inputs are not
-version controlled; `README.md` records how to rebuild them.
+JSON files under `results/ablations/`, the main ones with a markdown twin for reading. Large inputs are not
+version controlled; `README.md` records where they come from.
 
 ## Reproduction
 
-Each result names its own entry point in `reports/evidence.md`. The main table is
-`mv2_qpp_table.py`, selection per axis is `mv2_channel_select.py`, `mv2_variant_selection.py` and
-`mv2_language_selection.py`, the oracle audit is `mv2_axis_goldsplit.py` and
+`README.md` maps every number in the paper to its script and artifact, and each result names its
+entry point in `reports/evidence.md`. The learned selectors are `mv2_channel_select.py`,
+`mv2_variant_select_learned.py` and `mv2_language_select_learned.py`, the single-predictor tables
+are `mv2_qpp_table.py` and `mv2_row_inference.py`, the oracle audit is `mv2_axis_goldsplit.py` and
 `mv2_variant_goldsplit.py`, and the error analysis is `mv2_error_analysis.py`.
 
 ## What is deliberately not measured

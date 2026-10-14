@@ -10,6 +10,12 @@ and cached previously.
 
 MSR-VTT has one query phrasing per information need, so there is no event-duplicate grouping analogue.
 All predictor calibration remains out of fold under shuffled five-fold CV.
+
+  python src/multivent2/mv2_msrvtt_source_replication.py
+  python src/multivent2/mv2_msrvtt_source_replication.py --index-captions <captions.jsonl> --tag supcap
+
+Needs the cached MSR-VTT components under data/ and the Q2E repository at external/q2e_official,
+imported through the helpers in src/evaluation/.
 """
 
 import json

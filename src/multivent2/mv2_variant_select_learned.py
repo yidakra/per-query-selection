@@ -24,7 +24,7 @@ _ROOT = os.path.dirname(os.path.dirname(HERE))
 DATA = os.path.join(_ROOT, "data", "multivent2")
 ABL = os.path.join(_ROOT, "results", "ablations")
 
-from mv2_io import load_qrels  # noqa: E402
+from mv2_io import load_qrels, load_json  # noqa: E402
 from mv2_qsd import event_groups  # noqa: E402
 
 
@@ -45,7 +45,7 @@ def main():
     from sklearn.model_selection import GroupKFold
     from mv2_channel_select import mk, group_signflip_p
 
-    d = json.load(open(a.features))
+    d = load_json(a.features)
     rows = d["rows"]
     by_q = collections.defaultdict(list)
     for r in rows:

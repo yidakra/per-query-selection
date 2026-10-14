@@ -8,8 +8,20 @@ Formats, taken from the HF dataset `hltcoe/MultiVENT2.0`:
 - run JSON: `{query_id: {doc_id: score}}`.
 """
 import csv
+import gzip
 import json
+import os
+
 import jsonlines
+
+
+def load_json(path):
+    """Read a JSON file; falls back to `path + ".gz"` so large artifacts can ship compressed."""
+    if not os.path.exists(path) and os.path.exists(path + ".gz"):
+        path = path + ".gz"
+    opener = gzip.open if path.endswith(".gz") else open
+    with opener(path, "rt") as f:
+        return json.load(f)
 
 
 def load_queries(path):

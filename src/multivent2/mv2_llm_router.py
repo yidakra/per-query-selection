@@ -1,6 +1,6 @@
-"""Zero-shot LLM router: the strongest query-only predictor the research plan names.
+"""Zero-shot LLM router: the strongest query-only predictor.
 
-Category 1 of the plan's RQ2 (query and corpus information, no retrieval results): an instruction
+Query-only information, no retrieval results: an instruction
 LLM reads the query text alone and picks which evidence channel to search and which language to
 ask in. This is the "you never tried the most natural approach" objection made concrete, and the
 ModaRoute-style baseline reviewers will expect. Self-hosted qwen2.5-7b via Ollama, temperature 0,

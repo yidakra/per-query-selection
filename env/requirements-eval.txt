@@ -1,25 +1,30 @@
+# Python 3.10. Install with: uv pip install -r env/requirements-eval.txt
+# Versions are the ones in environment/pip_freeze.txt.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+ir-measures==0.4.3
+jsonlines==4.0.0
+requests==2.34.2
+tqdm==4.68.3
 torch==2.5.1
 torchvision==0.20.1
 torchaudio==2.5.1
+torchmetrics==1.6.1
 transformers==4.48.1
 datasets==3.2.0
-torchmetrics==1.6.1
-open-clip-torch==2.16.0
-ragatouille==0.0.8.post4
 sentence-transformers==2.7.0
-decord==0.6.0
-numpy==1.26.4
-pandas==2.2.3
-python-box==7.3.2
-gitpython==3.1.44
-gdown==5.2.0
 huggingface-hub==0.28.1
 faiss-cpu==1.9.0.post1
-# 0.28.0, not 0.19.6: the old client hard-rejects any API key whose length != 40,
-# so it cannot accept W&B's current `wandb_v1_...` keys (86 chars, underscore-delimited).
-wandb==0.28.0
-einops
-# router / tier-C analysis (TF-IDF+LogReg router, gradient-boosted selector)
-scikit-learn==1.7.2
-# energy accounting; src/evaluation/tracking.py raises without it unless CC_OPTIONAL=1
-codecarbon==3.2.8
+# PLAID-X speech index (mv2_plaidx_channel.py)
+ragatouille==0.0.8.post4
+# query rewritings (mv2_generate_variants.py)
+querygym==0.2.0
+openai==2.44.0
+# query translations (mv2_translate_queries.py) and the caption experiments
+einops==0.8.2
+open-clip-torch==2.16.0
+decord==0.6.0
+pynvml==13.0.1

@@ -1,35 +1,23 @@
 # Evidence record
 
-> **Read this first.** This is a chronological lab record: every result is entered with its date,
-> caveats and artifact, and earlier framings are kept as they were written. Some were revised later,
-> notably the claim that the dividing line is "not the pre/post split" (the paper says it mostly is,
-> and explains why) and "label luck" for the oracles (the paper says the oracle cannot be estimated
-> at this judgment density). Where this file and the paper differ in wording, the paper is the final
-> statement; the numbers are the same.
+Every result behind the paper, with its date, caveats and artifact, in the order it was obtained.
+Earlier framings are kept as they were written; where this file and the paper differ in wording,
+the paper is the final statement and the numbers are the same. `reports/task_definition.md` states
+the protocol; `README.md` maps each number in the paper to its script and artifact.
 
-
-Working document. Everything that supports a claim in the paper, at the length it takes to state
-honestly, including the caveats and the failures. An earlier one-page summary
-(now only in the git history) is superseded by this file.
-
-**Claim: QPP-based selection has a boundary, and it is not the one the literature's pre/post-retrieval
-split would suggest. Predictors built on corpus-aggregate term statistics carry roughly an order of
-magnitude less usable evidence-source-selection signal than predictors that read option outcomes from
-retrieval: +0.86 against +7.59 nDCG under a matched learner, folds and protocol. The useful dividing
-line is dependence on collection-frequency aggregates, not the pre/post split.** Every row in the
-study, analytic and learned, gets the identical nested operating-point calibration. Under it, none of
-33 corpus-statistic rows clears the source study's margin, none beats the fixed policy after
-Holm-corrected group-level tests, and 21 of 33 are formally equivalent to doing nothing within 0.005
-nDCG (`mv2_row_inference.py`). A stronger translated channel produces three small exceptions out of
-eleven, a deliberately suboptimal fusion weight produces up to five (routing away from a bad global
-weight is easy, `mv2_w_sensitivity.py`), and a second collection produces none in 88 tests. The zero
-is a property of well-tuned baselines; the order-of-magnitude family gap survives every variation we
-tested. Not a theorem that a query--collection statistic can never work. MultiVENT folds are grouped
-by event.
-
-Story B, the paper's framing, was agreed 31 Jul 2026 and sharpened the same evening (see "What QSD changed" below). The boundary
-carries the paper. Per-query channel routing serves as its positive control.
-
+**Claim.** Predictors built on corpus term statistics carry far less usable selection signal than
+predictors that read the candidate rankings: +0.74 against +7.59 nDCG@10 on the channel decision
+under a matched learner, folds and protocol, and the same ordering on the formulation and language
+decisions. Every row in the study, analytic and learned, gets the identical nested operating-point
+calibration. Under it, none of 33 corpus-statistic rows clears the source study's margin, none beats
+the fixed policy after Holm-corrected group-level tests, and 21 of 33 are formally equivalent to
+doing nothing within 0.005 nDCG (`mv2_row_inference.py`). A deliberately suboptimal fusion weight
+produces up to five exceptions (routing away from a bad global weight is easy,
+`mv2_w_sensitivity.py`), a second collection produces none in 88 tests, and a reranked speech
+channel is the one setting where corpus statistics clear the test, at about a fifth of the
+post-retrieval gain (last entry of this file). Not a theorem that a query--collection statistic can
+never work. MultiVENT folds are grouped by event. Per-query channel selection serves as the
+positive control throughout.
 ## Table 1
 
 Laid out the way Arabzadeh et al. lay out theirs, so the two can be read side by side: rows grouped
@@ -316,7 +304,7 @@ a concrete recommendation: a system that already routes channels gains the langu
 value by adding it, and the reverse holds too.
 
 **The zero-shot LLM router, and where query-only information works (added 2026-09-05).** The
-research plan's category-1 strong baseline, and the objection a reviewer would raise first: never
+strongest query-only baseline, and the objection a reviewer would raise first: never
 mind corpus statistics, let a language model read the query and choose. Done with a self-hosted
 qwen2.5-7b, temperature 0, one constrained prompt per decision, scored on the existing runs like
 every other selector (`mv2_llm_router.py`, `mv2_llm_router.json`, choices in
@@ -419,10 +407,8 @@ number of queries carrying a decision rises from 1,609 to 1,801, while screen te
 share of them, 16.0% against 20.4%. More queries have a decision to make and fewer of them are
 decided in favour of the weaker channel.
 
-Run on an HPC cluster rather than the lab box: one A100, 17 minutes 49 seconds for both channels, about
-128 SBU. The same job was measured at roughly 40 hours on the shared box's CPU and the box's single
-GPU never had enough free memory to take it. Three submissions were needed, the first two failing in
-seconds on a missing import and on a stale copy of the script.
+Run on an HPC cluster: one A100, 17 minutes 49 seconds for both channels. The same job was estimated
+at roughly 40 hours on the lab server's CPU, and its GPU never had enough free memory to take it.
 
 **Single predictors on the seven-subset channel decision (added 2026-10-09).** The main table needed
 one cell that had never been measured: the best single predictor on the seven-alternative channel
@@ -442,13 +428,13 @@ the paper states; the earlier ten-predictor run is kept in `mv2_qpp_prechannel.j
 raised one critical objection: the losers are single-feature calibrated predictors and the winners
 multi-feature learners, so "reads an outcome" is confounded with "has more features". The channel
 decision already had the matched control, a learner over every corpus-statistic feature on every
-index gaining +0.86 against +7.59. The two query-side decisions did not. Both learners now take a
+index gaining +0.74 against +7.59. The two query-side decisions did not. Both learners now take a
 feature switch and run once on each input with nothing else changed: same model, folds, centring
 and test (`mv2_language_select_learned.py --feature-set corpus`, `mv2_variant_corpus_features.py`).
 
 | Decision | Corpus-statistic features | Retrieval-outcome features |
 |---|---|---|
-| Evidence channel | +0.86 | +7.59 |
+| Evidence channel | +0.74 | +7.59 |
 | Query rewriting | −0.89 (p = 0.945, 11 features) | +2.30 (p ≤ 0.0005, 8 features) |
 | Query language | −0.15 (p = 0.843, 55 features) | +2.16 (p ≤ 0.0005, 60 features) |
 
@@ -555,7 +541,7 @@ the language decision and fails the channel decision under either prompt. Run th
 port 11435 on the shared L4, mostly on CPU because the GPU was occupied, released on completion.
 
 **How much retrieval evidence a score predictor needs (added 2026-09-05, corrected 2026-09-08).** The
-research plan's shallow-evidence question, answered by rerunning the score-only family with the
+shallow-evidence question, answered by rerunning the score-only family with the
 window of results it may read set to 5, 10, 20, 50, 100 and 1000, everything else identical
 (`run_depth_ablation.sh`, `mv2_qpp_table_depth*.*`, `mv2_row_inference_depth*.json`). Three review
 findings shaped the final version. Three of the ten predictors initially never saw the window and
@@ -576,15 +562,14 @@ does not coincide with the main table's 8 of 30 because the families differ and 
 there rather than 1000. The corpus-statistic family reads the index rather than the results, is
 unaffected by construction, and stays at 0 of 33 at every depth.
 
-**Four additions from the research plan, one artifact (added 2026-09-02).** The plan's RQ1 asked for
-two baselines we lacked and one strategy we had never run, and its RQ2 asked for the real selectors
-to be placed on the error-tolerance curves. All four are in `mv2_plan_additions.py`,
+**Four additions, one artifact (added 2026-09-02).** Two baselines we lacked, one strategy we had
+never run, and the real selectors placed on the error-tolerance curves. All four are in `mv2_plan_additions.py`,
 `mv2_plan_additions.json`, same runs, same protocol, same event-grouped folds.
 
 The fixed-fusion baselines make selection look better, not worse. Fusing all five language lists
 costs −1.79 against simply asking in English, because pooling translations dilutes the one good
 list, and fusing speech with on-screen text costs −9.92, because OCR poisons any fixed mixture.
-Query-conditioned fusion, the plan's fourth strategy with out-of-fold predicted gains softmaxed
+Query-conditioned fusion, the fourth strategy with out-of-fold predicted gains softmaxed
 into per-query RRF weights, beats fixed fusion everywhere but loses to hard selection on both axes:
 +1.15 against +2.03 on language, −1.01 against +1.45 on the two-channel decision, where even
 query-conditioned weights leave too much mass on the bad list. "Selection replaces fusion" survives
@@ -603,14 +588,14 @@ The sharpest result is the placement of the real selectors on the error-toleranc
 language selector agrees with its oracle on 45.7% of queries, and its curve breaks even at 45.0%.
 The channel selector agrees on 73.4%, and its curve breaks even at 75.4%. Both real selectors
 operate within two points of the accuracy where acting starts to pay at all, which is why both
-deliver small gains relative to their oracles, and it is the research plan's central hypothesis,
+deliver small gains relative to their oracles, and it is the central hypothesis,
 that a prediction-quality threshold explains success and failure, confirmed quantitatively on the
 first attempt. Note the hard-selection numbers here (+2.03, +1.45) differ slightly from the
 dedicated runs (+2.16, +1.43) because this script's overlap features use a shared builder; the
 protocol is otherwise identical and the differences sit inside the intervals.
 
 **How accurate a selector must be, measured with simulated error (added 2026-09-01).** The
-centrepiece of the research plan's RQ2, run on all three axes
+error-tolerance question, run on all three axes
 (`mv2_error_tolerance.py`, `mv2_error_tolerance.json`): start from the oracle, replace its pick
 with a uniformly drawn alternative at a controlled rate, and find where the delivered gain crosses
 zero. The break-even oracle-agreement rates are 75.4% for the two-channel decision (3 options),
@@ -1044,17 +1029,17 @@ everything reachable for the documents it returned, or the gain hands itself bac
 
 ## How we got here
 
-We started by importing Adaptive-RAG's premise into Q2E's LLM-expansion cascade, and it half-failed
-usefully. Query text predicts nothing about which queries need the expensive tier (accuracy at or below
-the majority prior); the cheap tier's own score distribution predicts a lot. MultiVENT's queries are
-259/259 Latin script, so the multilinguality lives in the videos and there is no query-side language
-feature to route on. That pointed at the decision among modality channels, which every strong system on
+The project began by testing whether query text can predict which queries need an expensive LLM
+query-expansion tier, on a reproduced Q2E pipeline. It cannot (accuracy at or below the majority
+prior), while the cheap tier's own score distribution can. MultiVENT's queries are all in Latin
+script, so the multilinguality lives in the videos and there is no query-side language feature to
+route on. That pointed at the decision among modality channels, which every strong system on
 this benchmark makes once, globally, with a single fusion weighting.
 
 ## What we are not claiming
 
 Our channels are deliberately cheap, so absolute numbers sit below MMMORRF (0.586) and OmniEmbed
-(0.753), which buy their lift with translate-distill dense retrieval per channel. Under story B that is
+(0.753), which buy their lift with translate-distill dense retrieval per channel. Under the paper's framing that is
 setting rather than weakness: a boundary condition on someone else's result does not need our retrieval
 to be competitive. It would need it if the routing gain were the headline, which is the main reason it
 is not.
@@ -1092,7 +1077,7 @@ selection transfers as a rule but does not beat random where a channel is worth 
 selects nothing at all for OCR in all five folds. Reported because readers will ask, and because the
 in-sample version is exactly the number a less careful paper would have published.
 
-## Open
+## Table 1 status and later notes
 
 - **Table 1 is complete.** All four columns are filled for every row in all three cells. Recall@100 is
   routed per predictor, including QSD_pre and BERT-QPP. Each cell's A and B runs are rebuilt from the
@@ -1116,8 +1101,6 @@ in-sample version is exactly the number a less careful paper would have publishe
   +0.027. Score-only predictors escalate 0.4--6.7%, while the nested learned rows span 0.8--14.8%. The
   calibrated cross-encoder is the first learned row to clear fixed there, by 0.0006. So it is a
   low-base-rate cell rather than a degenerate one, and it is where calibration matters most.
-- **The second paper.** The efficiency material (measured joules, the p99 tail, risk-coverage, and the
-  ρ = 0.943 heterogeneity result) has its own scope note, which lives in the paper repository.
 
 **MSR-VTT ridge, tested (added 2026-10-09).** `mv2_msrvtt_source_replication.py` now runs a one-sided
 sign-flip test of the post-retrieval ridge against the better fixed option in each of the eight

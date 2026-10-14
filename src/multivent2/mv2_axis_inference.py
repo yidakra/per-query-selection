@@ -25,7 +25,7 @@ _ROOT = os.path.dirname(os.path.dirname(HERE))
 DATA = os.path.join(_ROOT, "data", "multivent2")
 ABL = os.path.join(_ROOT, "results", "ablations")
 
-from mv2_io import load_qrels, load_run, load_queries  # noqa: E402
+from mv2_io import load_qrels, load_run, load_queries, load_json  # noqa: E402
 from mv2_ab import per_query_ndcg  # noqa: E402
 from mv2_qsd import event_groups  # noqa: E402
 from mv2_row_inference import group_stats, holm  # noqa: E402
@@ -103,7 +103,7 @@ def language_axis(delta, out):
 def variant_axis(delta, out):
     from mv2_qpp_predictors import PRE_RETRIEVAL, SCORE_ONLY
     sel_full = json.load(open(os.path.join(ABL, "mv2_variant_selection_full.json")))
-    feats = json.load(open(os.path.join(ABL, "mv2_variant_features_full.json")))
+    feats = load_json(os.path.join(ABL, "mv2_variant_features_full.json"))
     by_q = collections.defaultdict(list)
     for r in feats["rows"]:
         by_q[r["qid"]].append(r)

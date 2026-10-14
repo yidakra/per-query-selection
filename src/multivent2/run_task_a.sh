@@ -1,5 +1,5 @@
 #!/bin/bash
-# Task A driver: build the per-formulation cells, then run the symmetric protocol and per-row
+# Formulation-robustness driver (Task A of the pre-registration): build the per-formulation cells, then run the symmetric protocol and per-row
 # inference for each formulation. Pause variant generation before running (needs the GPU).
 set -e
 cd "$(dirname "$0")/../.." && source .venv-eval/bin/activate

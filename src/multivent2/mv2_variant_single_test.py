@@ -15,7 +15,7 @@ import json
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from mv2_io import load_qrels  # noqa: E402
+from mv2_io import load_qrels, load_json  # noqa: E402
 from mv2_qsd import event_groups  # noqa: E402
 from mv2_row_inference import group_stats, holm  # noqa: E402
 
@@ -26,7 +26,7 @@ ABL = os.path.join(_ROOT, "results", "ablations")
 
 def main():
     qrels, _ = load_qrels(os.path.join(DATA, "multivent_2_test_judgments.jsonl"))
-    feats = json.load(open(os.path.join(ABL, "mv2_variant_features_full.json")))
+    feats = load_json(os.path.join(ABL, "mv2_variant_features_full.json"))
     nd = {(r["qid"], r["label"]): r["ndcg10"] for r in feats["rows"]}
     picks = [json.loads(line) for line in open(os.path.join(DATA, "variant_picks_full.jsonl"))]
     policies = [k for k in picks[0] if k.startswith("sel_")]

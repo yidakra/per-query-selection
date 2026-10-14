@@ -10,9 +10,9 @@
       "kway_routed": 0.326358915617306,
       "kway_gap": 1.304323928998391,
       "kway_p_group_signflip": 0.0004997501249375312,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_original.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_original.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_original.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_original.json",
+      "queries_csv": "data/multivent2/variant_queries_original.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_original.json"
     },
     "genqr": {
       "asr": 0.2553709324993625,
@@ -22,9 +22,9 @@
       "kway_routed": 0.27076522533848674,
       "kway_gap": 1.5394292839124246,
       "kway_p_group_signflip": 0.0009995002498750624,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_genqr.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_genqr.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_genqr.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_genqr.json",
+      "queries_csv": "data/multivent2/variant_queries_genqr.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_genqr.json"
     },
     "genqr_ensemble": {
       "asr": 0.25305184911426565,
@@ -34,9 +34,9 @@
       "kway_routed": 0.26765489359322303,
       "kway_gap": 1.4603044478957383,
       "kway_p_group_signflip": 0.0004997501249375312,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_genqr_ensemble.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_genqr_ensemble.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_genqr_ensemble.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_genqr_ensemble.json",
+      "queries_csv": "data/multivent2/variant_queries_genqr_ensemble.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_genqr_ensemble.json"
     },
     "mugi": {
       "asr": 0.30644362137085324,
@@ -46,9 +46,9 @@
       "kway_routed": 0.3184144892545686,
       "kway_gap": 1.1970867883715375,
       "kway_p_group_signflip": 0.004997501249375313,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_mugi.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_mugi.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_mugi.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_mugi.json",
+      "queries_csv": "data/multivent2/variant_queries_mugi.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_mugi.json"
     },
     "qa_expand": {
       "asr": 0.2948968404006319,
@@ -58,9 +58,9 @@
       "kway_routed": 0.3136187166728455,
       "kway_gap": 1.8721876272213611,
       "kway_p_group_signflip": 0.0004997501249375312,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_qa_expand.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_qa_expand.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_qa_expand.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_qa_expand.json",
+      "queries_csv": "data/multivent2/variant_queries_qa_expand.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_qa_expand.json"
     },
     "query2doc": {
       "asr": 0.31060385715136435,
@@ -70,9 +70,9 @@
       "kway_routed": 0.3236122329955178,
       "kway_gap": 1.300837584415343,
       "kway_p_group_signflip": 0.0009995002498750624,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_query2doc.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_query2doc.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_query2doc.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_query2doc.json",
+      "queries_csv": "data/multivent2/variant_queries_query2doc.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_query2doc.json"
     },
     "query2e": {
       "asr": 0.2609526728240449,
@@ -82,9 +82,9 @@
       "kway_routed": 0.27847475535052724,
       "kway_gap": 1.7522082526482352,
       "kway_p_group_signflip": 0.0009995002498750624,
-      "cell": "/home/ubuntu/adaptive-q2e/results/ablations/mv2_cell_asr_v_ocr_query2e.json",
-      "queries_csv": "/home/ubuntu/adaptive-q2e/data/multivent2/variant_queries_query2e.csv",
-      "score_run": "/home/ubuntu/adaptive-q2e/data/multivent2/asr_dense_bge-m3_var_query2e.json"
+      "cell": "results/ablations/mv2_cell_asr_v_ocr_query2e.json",
+      "queries_csv": "data/multivent2/variant_queries_query2e.csv",
+      "score_run": "data/multivent2/asr_dense_bge-m3_var_query2e.json"
     }
   }
 }
