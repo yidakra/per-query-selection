@@ -52,12 +52,13 @@ def channel_pairs(data, qrels):
 
 def formulation_pairs(abl, qrels):
     from mv2_channel_select import mk
+    from mv2_io import load_json
     from mv2_qsd import event_groups
 
     qids = labels = y = groups = None
     policies = []
     for file in ("mv2_variant_features_corpus.json", "mv2_variant_features_full.json"):
-        rows = sorted(json.loads((abl / file).read_text())["rows"],
+        rows = sorted(load_json(str(abl / file))["rows"],
                       key=lambda row: (row["qid"], row["label"]))
         keys = [(row["qid"], row["label"]) for row in rows]
         ids = sorted({key[0] for key in keys})

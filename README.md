@@ -1,4 +1,13 @@
-# per-query-selection
+# When Do Adaptive Retrieval Decisions Require Post-Retrieval Evidence?
+
+**A Study in Multilingual Video Search**
+
+Ark Deliev and Jingfen Qiao · ECIR 2027, short paper 565
+
+The [camera-ready release](https://github.com/yidakra/per-query-selection/releases/tag/v1.0.0)
+collects the code and results used in the paper. Start with the [exact routing prompts](results/camera_ready/prompts.md),
+[paired policy comparisons](results/camera_ready/paired.json), or [per-request retrieval timings](results/camera_ready/timing.json).
+The [analysis guide](analysis/README.md) explains how to rerun the experiments.
 
 Code and results for a study of **adaptive retrieval decisions in multilingual video search**: does
 deciding which evidence channel to search, which query formulation to run and which language to ask
