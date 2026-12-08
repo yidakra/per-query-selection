@@ -20,6 +20,10 @@ is the document-side evidence source, which is the channel decision on that coll
 
 ## Paper results and where they come from
 
+The [camera-ready analyses](analysis/README.md) reproduce the direct comparisons between
+predictor families, the query-only routing controls and the retrieval-time measurements.
+Their outputs are in `results/camera_ready/`.
+
 Every number in the paper is computed by a script in `src/multivent2/` and stored in
 `results/ablations/`. Each script's docstring gives its exact command line.
 

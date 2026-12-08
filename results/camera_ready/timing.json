@@ -1,0 +1,356 @@
+{
+  "seed": 565,
+  "warmup": "test_pt2_query_451",
+  "population": 2546,
+  "model": "BAAI/bge-m3",
+  "model_max_seq_length": 8192,
+  "topk": 1000,
+  "documents": 109488,
+  "windows": 175716,
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.5.1+cu124",
+  "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39",
+  "samples": [
+    {
+      "qid": "test_pt2_query_2191",
+      "seconds": {
+        "language": 0.5425816811621189,
+        "formulation": 69.76347804069519,
+        "fixed": 0.16734838020056486
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_239",
+      "seconds": {
+        "language": 0.6229966888204217,
+        "formulation": 59.464742325246334,
+        "fixed": 0.13784123305231333
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_284",
+      "seconds": {
+        "formulation": 89.83460102695972,
+        "language": 2.1279313368722796,
+        "fixed": 0.18907300475984812
+      },
+      "order": [
+        "formulation",
+        "language",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2536",
+      "seconds": {
+        "formulation": 132.12698646634817,
+        "language": 0.4624938266351819,
+        "fixed": 0.1865448160097003
+      },
+      "order": [
+        "formulation",
+        "language",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2167",
+      "seconds": {
+        "language": 0.3899596258997917,
+        "formulation": 106.84872362576425,
+        "fixed": 0.17100520059466362
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1569",
+      "seconds": {
+        "language": 0.5751748289912939,
+        "fixed": 0.1554249469190836,
+        "formulation": 81.9393638074398
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1438",
+      "seconds": {
+        "fixed": 0.1663422016426921,
+        "language": 0.3337390273809433,
+        "formulation": 86.97333375643939
+      },
+      "order": [
+        "fixed",
+        "language",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2160",
+      "seconds": {
+        "formulation": 93.40185041539371,
+        "fixed": 0.1503263246268034,
+        "language": 0.37229445204138756
+      },
+      "order": [
+        "formulation",
+        "fixed",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_745",
+      "seconds": {
+        "formulation": 83.55814845953137,
+        "fixed": 0.13918136060237885,
+        "language": 0.4256516629830003
+      },
+      "order": [
+        "formulation",
+        "fixed",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_229",
+      "seconds": {
+        "language": 0.5801256997510791,
+        "fixed": 0.17027486488223076,
+        "formulation": 87.66202840488404
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_305",
+      "seconds": {
+        "language": 0.46236653812229633,
+        "formulation": 87.24618251528591,
+        "fixed": 0.1641118386760354
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2491",
+      "seconds": {
+        "language": 0.5670203734189272,
+        "formulation": 106.21453216206282,
+        "fixed": 0.15916367061436176
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_182",
+      "seconds": {
+        "language": 0.34094724897295237,
+        "fixed": 0.13225801568478346,
+        "formulation": 96.0037389928475
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1599",
+      "seconds": {
+        "formulation": 92.1605474371463,
+        "fixed": 0.1490396959707141,
+        "language": 0.3582867728546262
+      },
+      "order": [
+        "formulation",
+        "fixed",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1568",
+      "seconds": {
+        "formulation": 90.57492885738611,
+        "fixed": 0.13709496147930622,
+        "language": 0.4281005347147584
+      },
+      "order": [
+        "formulation",
+        "fixed",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2152",
+      "seconds": {
+        "language": 0.485751923173666,
+        "fixed": 0.14372580498456955,
+        "formulation": 82.86199130490422
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_576",
+      "seconds": {
+        "formulation": 104.3362868707627,
+        "language": 0.4208235926926136,
+        "fixed": 0.16068659257143736
+      },
+      "order": [
+        "formulation",
+        "language",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2210",
+      "seconds": {
+        "formulation": 88.32278974540532,
+        "fixed": 0.14406058099120855,
+        "language": 3.8725659968331456
+      },
+      "order": [
+        "formulation",
+        "fixed",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1416",
+      "seconds": {
+        "language": 0.27716935332864523,
+        "formulation": 101.12553598359227,
+        "fixed": 0.14236504957079887
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_489",
+      "seconds": {
+        "language": 0.40071714483201504,
+        "fixed": 0.16738976538181305,
+        "formulation": 82.3169092880562
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1967",
+      "seconds": {
+        "language": 0.5004444383084774,
+        "fixed": 0.1619877591729164,
+        "formulation": 84.31578868068755
+      },
+      "order": [
+        "language",
+        "fixed",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_790",
+      "seconds": {
+        "fixed": 0.1712577771395445,
+        "formulation": 91.6914066048339,
+        "language": 0.3691358473151922
+      },
+      "order": [
+        "fixed",
+        "formulation",
+        "language"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_1947",
+      "seconds": {
+        "fixed": 0.14719446562230587,
+        "language": 0.38530353643000126,
+        "formulation": 105.93974678684026
+      },
+      "order": [
+        "fixed",
+        "language",
+        "formulation"
+      ]
+    },
+    {
+      "qid": "test_pt2_query_2122",
+      "seconds": {
+        "language": 0.4847919521853328,
+        "formulation": 98.14193128980696,
+        "fixed": 0.15465509612113237
+      },
+      "order": [
+        "language",
+        "formulation",
+        "fixed"
+      ]
+    }
+  ],
+  "seconds": {
+    "fixed": {
+      "median": 0.15729430876672268,
+      "p90": 0.17118200417608023
+    },
+    "language": {
+      "median": 0.44523353641852736,
+      "p90": 0.6101353920996189
+    },
+    "formulation": {
+      "median": 90.20476494217291,
+      "p90": 106.13209654949605
+    }
+  },
+  "tokens": {
+    "original": {
+      "n": 24,
+      "median": 11.5,
+      "p90": 14.0,
+      "max": 20
+    },
+    "rewrites": {
+      "n": 720,
+      "median": 264.5,
+      "p90": 712.5000000000001,
+      "max": 1154
+    }
+  }
+}

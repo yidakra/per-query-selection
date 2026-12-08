@@ -1,0 +1,26 @@
+{
+  "model": "qwen2.5:7b",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "prompt": "You route search queries over a collection of news videos in many languages.\nYou can search the speech transcript, the text visible on screen, and visual frames.\nWhen several channels are selected, the system combines their rankings.\nChoose the most useful search for this query.\n\n1. Speech\n2. On-screen text\n3. Visual frames\n4. Speech and on-screen text\n5. Speech and visual frames\n6. On-screen text and visual frames\n7. Speech, on-screen text and visual frames\n\nQuery: \"{query}\"\n\nReply with just the number of your choice.",
+  "options": [
+    "asr",
+    "ocr",
+    "visual",
+    "asr+ocr",
+    "asr+visual",
+    "ocr+visual",
+    "asr+ocr+visual"
+  ],
+  "default": 0.33715160205194816,
+  "routed": 0.27775814335056903,
+  "difference": -0.05939345870137913,
+  "ci95": [
+    -0.07137241117260086,
+    -0.04674907643289334
+  ],
+  "n": 2546,
+  "counts": {
+    "asr+ocr+visual": 2545,
+    "ocr+visual": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "explicit_content_language": {
+    "n": 1,
+    "english": 0.0,
+    "routed": 0.0,
+    "difference": 0.0
+  },
+  "other_lexical_matches": {
+    "n": 170,
+    "english": 0.22877243391854718,
+    "routed": 0.2927109051687483,
+    "difference": 0.06393847125020113
+  },
+  "no_lexical_match": {
+    "n": 2375,
+    "english": 0.31954991510263725,
+    "routed": 0.3470412307650535,
+    "difference": 0.02749131566241625
+  },
+  "all_except_explicit": {
+    "n": 2545,
+    "english": 0.31348619337324807,
+    "routed": 0.343412093102432,
+    "difference": 0.029925899729183914
+  },
+  "explicit_choice": "ko"
+}

@@ -1,0 +1,24 @@
+{
+  "n": 2546,
+  "model": "qwen2.5:7b",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "prompt": "You route search queries over a collection of news videos. The videos are in English, Chinese, Korean, Russian and Arabic. The query can be issued in its original English or translated into one of those languages before searching.\n\nQuery: \"{query}\"\n\nIn which language should this query be issued? Reply with exactly one word: English, Chinese, Korean, Russian, or Arabic.",
+  "english": 0.31336306446775974,
+  "original_hinted": 0.3432772101122111,
+  "hinted_replay": 0.34299658536249833,
+  "without_hint": 0.3264241156361964,
+  "difference": -0.016572469726301903,
+  "ci95": [
+    -0.02261879995064958,
+    -0.01057899678798178
+  ],
+  "counts": {
+    "en": 2173,
+    "ko": 155,
+    "ru": 115,
+    "zh": 95,
+    "ar": 8
+  },
+  "same_choice": 2026,
+  "replay_agrees_with_original": 2506
+}
