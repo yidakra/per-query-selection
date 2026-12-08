@@ -10,7 +10,6 @@ Use the experiment Python environment and a populated checkout with the resource
 python analysis/paired.py . results/camera_ready/paired.json
 python analysis/language_mentions.py . results/camera_ready/language_mentions.json
 python analysis/channel_timing.py . results/camera_ready/channel_timing.json
-python analysis/timing.py . results/camera_ready/timing.json
 ```
 
 The paired script requires both `mv2_variant_features_full.json` and `mv2_variant_features_corpus.json` under `results/ablations/`. It verifies each reconstructed pre- and post-retrieval mean against the original result file. The unit of resampling is a connected group, with query-weighted means, 10,000 draws for each test and confidence interval, and Holm adjustment over the four direct comparisons. The percentile intervals themselves are unadjusted.
@@ -20,6 +19,26 @@ The language-mention audit uses whole-word, case-insensitive matches for the fiv
 ## Timings
 
 The channel benchmark samples 256 distinct queries. It starts with the three top-1,000 rankings in memory and ends with the top ten fused documents. It pairs the policy fitted outside the query's fold with the fixed subset from the same fold. The experiment includes sorting, feature extraction and prediction where needed. It excludes retrieval of the input lists.
+
+The query-text benchmark requires the transcript embedding cache at `runs/embcache/asr_bge-m3.npz`. To build it once, start from the repository root with the MultiVENT test queries and judgments in `data/multivent2/`. If you already have `data/multivent2/asr_text.jsonl`, skip extraction. Otherwise, place the benchmark's transcript archive at `data/multivent2/raw/features/test/whisper_asr.zip` and run:
+
+```sh
+python src/multivent2/mv2_extract_text.py --which asr
+```
+
+Build the cache on a CUDA machine, setting `--gpu` to the physical index of the GPU you intend to use. The builder also writes an English ranked list and its timing metadata to the output directory.
+
+```sh
+mkdir -p runs/embcache
+python src/multivent2/mv2_dense_channel.py --which asr --model BAAI/bge-m3 --gpu 0 \
+  --save-embeddings runs/embcache/asr_bge-m3.npz --out runs/embcache/asr_dense_bge-m3.json
+```
+
+Once the cache, four translated query CSVs and `data/multivent2/query_variants.jsonl` are in place, run the CPU benchmark from the repository root:
+
+```sh
+python analysis/timing.py . results/camera_ready/timing.json
+```
 
 The query-text benchmark samples 24 distinct queries with complete candidate pools plus one disjoint warm-up. For every query it runs all three policies in random order on a four-thread AMD EPYC-Genoa CPU. Each request encodes its candidates in a single batch, searches all 175,716 transcript windows across 109,488 documents, and materializes the top 1,000 for each candidate. The original FP16 index is loaded into FP32 once. The result measures query encoding and retrieval with a warm model and index. It excludes rewriting, translation, policy fitting, ranking selection, and file or network I/O. Per-request timings depend on query lengths, hardware and batching.
 
