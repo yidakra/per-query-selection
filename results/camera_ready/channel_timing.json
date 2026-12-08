@@ -1,0 +1,1293 @@
+{
+  "seed": 565,
+  "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39",
+  "warmup": "test_pt2_query_451",
+  "n": 256,
+  "base_retrieval": "precomputed in memory",
+  "samples": [
+    {
+      "qid": "test_pt2_query_2191",
+      "adaptive_ms": 2.480707,
+      "fixed_ms": 0.563748
+    },
+    {
+      "qid": "test_pt2_query_239",
+      "adaptive_ms": 2.146272,
+      "fixed_ms": 0.622489
+    },
+    {
+      "qid": "test_pt2_query_284",
+      "adaptive_ms": 2.01614,
+      "fixed_ms": 0.606149
+    },
+    {
+      "qid": "test_pt2_query_2536",
+      "fixed_ms": 0.877823,
+      "adaptive_ms": 1.746486
+    },
+    {
+      "qid": "test_pt2_query_2167",
+      "adaptive_ms": 1.93869,
+      "fixed_ms": 0.603049
+    },
+    {
+      "qid": "test_pt2_query_1569",
+      "adaptive_ms": 2.03048,
+      "fixed_ms": 0.60157
+    },
+    {
+      "qid": "test_pt2_query_1438",
+      "fixed_ms": 0.826492,
+      "adaptive_ms": 2.346325
+    },
+    {
+      "qid": "test_pt2_query_2160",
+      "adaptive_ms": 1.910429,
+      "fixed_ms": 0.571479
+    },
+    {
+      "qid": "test_pt2_query_745",
+      "fixed_ms": 0.894143,
+      "adaptive_ms": 1.738456
+    },
+    {
+      "qid": "test_pt2_query_229",
+      "fixed_ms": 0.845683,
+      "adaptive_ms": 2.00794
+    },
+    {
+      "qid": "test_pt2_query_305",
+      "fixed_ms": 0.809713,
+      "adaptive_ms": 1.692295
+    },
+    {
+      "qid": "test_pt2_query_2491",
+      "adaptive_ms": 1.912809,
+      "fixed_ms": 0.61202
+    },
+    {
+      "qid": "test_pt2_query_182",
+      "fixed_ms": 0.73717,
+      "adaptive_ms": 1.730326
+    },
+    {
+      "qid": "test_pt2_query_1599",
+      "fixed_ms": 0.777282,
+      "adaptive_ms": 1.754647
+    },
+    {
+      "qid": "test_pt2_query_1568",
+      "adaptive_ms": 1.800556,
+      "fixed_ms": 0.58593
+    },
+    {
+      "qid": "test_pt2_query_2152",
+      "fixed_ms": 0.774581,
+      "adaptive_ms": 2.157693
+    },
+    {
+      "qid": "test_pt2_query_576",
+      "adaptive_ms": 2.120242,
+      "fixed_ms": 0.599758
+    },
+    {
+      "qid": "test_pt2_query_2210",
+      "adaptive_ms": 1.876309,
+      "fixed_ms": 0.568889
+    },
+    {
+      "qid": "test_pt2_query_1416",
+      "fixed_ms": 0.700331,
+      "adaptive_ms": 1.994119
+    },
+    {
+      "qid": "test_pt2_query_489",
+      "adaptive_ms": 1.846458,
+      "fixed_ms": 0.616839
+    },
+    {
+      "qid": "test_pt2_query_1967",
+      "adaptive_ms": 1.891289,
+      "fixed_ms": 0.589749
+    },
+    {
+      "qid": "test_pt2_query_790",
+      "fixed_ms": 0.754972,
+      "adaptive_ms": 1.998599
+    },
+    {
+      "qid": "test_pt2_query_1947",
+      "adaptive_ms": 1.798427,
+      "fixed_ms": 0.57649
+    },
+    {
+      "qid": "test_pt2_query_2122",
+      "fixed_ms": 0.71295,
+      "adaptive_ms": 1.669105
+    },
+    {
+      "qid": "test_pt2_query_2008",
+      "fixed_ms": 0.748482,
+      "adaptive_ms": 1.986889
+    },
+    {
+      "qid": "test_pt2_query_1196",
+      "fixed_ms": 0.786043,
+      "adaptive_ms": 1.712495
+    },
+    {
+      "qid": "test_pt2_query_1219",
+      "adaptive_ms": 1.793027,
+      "fixed_ms": 0.586079
+    },
+    {
+      "qid": "test_pt2_query_1576",
+      "adaptive_ms": 1.811497,
+      "fixed_ms": 0.61384
+    },
+    {
+      "qid": "test_pt2_query_1256",
+      "adaptive_ms": 1.889208,
+      "fixed_ms": 0.602269
+    },
+    {
+      "qid": "test_pt2_query_1459",
+      "adaptive_ms": 1.839978,
+      "fixed_ms": 0.587738
+    },
+    {
+      "qid": "test_pt2_query_1554",
+      "adaptive_ms": 2.143093,
+      "fixed_ms": 0.574199
+    },
+    {
+      "qid": "test_pt2_query_2275",
+      "fixed_ms": 0.898954,
+      "adaptive_ms": 2.04551
+    },
+    {
+      "qid": "test_pt2_query_1290",
+      "adaptive_ms": 1.804327,
+      "fixed_ms": 0.62219
+    },
+    {
+      "qid": "test_pt2_query_409",
+      "fixed_ms": 0.730741,
+      "adaptive_ms": 1.703655
+    },
+    {
+      "qid": "test_pt2_query_1860",
+      "adaptive_ms": 1.901718,
+      "fixed_ms": 0.60074
+    },
+    {
+      "qid": "test_pt2_query_1790",
+      "fixed_ms": 0.747621,
+      "adaptive_ms": 2.034921
+    },
+    {
+      "qid": "test_pt2_query_596",
+      "fixed_ms": 0.731891,
+      "adaptive_ms": 2.023101
+    },
+    {
+      "qid": "test_pt2_query_161",
+      "adaptive_ms": 1.842478,
+      "fixed_ms": 0.602318
+    },
+    {
+      "qid": "test_pt2_query_765",
+      "fixed_ms": 0.732102,
+      "adaptive_ms": 1.680125
+    },
+    {
+      "qid": "test_pt2_query_274",
+      "adaptive_ms": 1.806077,
+      "fixed_ms": 0.575448
+    },
+    {
+      "qid": "test_pt2_query_1989",
+      "adaptive_ms": 1.737167,
+      "fixed_ms": 0.604909
+    },
+    {
+      "qid": "test_pt2_query_1765",
+      "adaptive_ms": 1.871018,
+      "fixed_ms": 0.578649
+    },
+    {
+      "qid": "test_pt2_query_1920",
+      "adaptive_ms": 2.205423,
+      "fixed_ms": 0.560658
+    },
+    {
+      "qid": "test_pt2_query_964",
+      "fixed_ms": 0.700031,
+      "adaptive_ms": 1.733776
+    },
+    {
+      "qid": "test_pt2_query_791",
+      "fixed_ms": 0.702821,
+      "adaptive_ms": 1.671395
+    },
+    {
+      "qid": "test_pt2_query_929",
+      "fixed_ms": 0.787761,
+      "adaptive_ms": 1.684755
+    },
+    {
+      "qid": "test_pt2_query_1917",
+      "adaptive_ms": 1.822618,
+      "fixed_ms": 0.602059
+    },
+    {
+      "qid": "test_pt2_query_1302",
+      "fixed_ms": 0.729761,
+      "adaptive_ms": 2.321115
+    },
+    {
+      "qid": "test_pt2_query_1739",
+      "fixed_ms": 0.789762,
+      "adaptive_ms": 1.675845
+    },
+    {
+      "qid": "test_pt2_query_1109",
+      "adaptive_ms": 1.849527,
+      "fixed_ms": 0.605609
+    },
+    {
+      "qid": "test_pt2_query_1701",
+      "fixed_ms": 0.725111,
+      "adaptive_ms": 1.684476
+    },
+    {
+      "qid": "test_pt2_query_1498",
+      "adaptive_ms": 1.786256,
+      "fixed_ms": 0.613219
+    },
+    {
+      "qid": "test_pt2_query_930",
+      "fixed_ms": 0.751702,
+      "adaptive_ms": 2.044031
+    },
+    {
+      "qid": "test_pt2_query_147",
+      "fixed_ms": 0.764812,
+      "adaptive_ms": 1.687305
+    },
+    {
+      "qid": "test_pt2_query_527",
+      "fixed_ms": 0.822703,
+      "adaptive_ms": 1.693585
+    },
+    {
+      "qid": "test_pt2_query_557",
+      "adaptive_ms": 1.784727,
+      "fixed_ms": 0.621809
+    },
+    {
+      "qid": "test_pt2_query_1348",
+      "adaptive_ms": 1.836468,
+      "fixed_ms": 0.586229
+    },
+    {
+      "qid": "test_pt2_query_2087",
+      "adaptive_ms": 1.812377,
+      "fixed_ms": 0.61753
+    },
+    {
+      "qid": "test_pt2_query_1224",
+      "adaptive_ms": 2.144102,
+      "fixed_ms": 0.565618
+    },
+    {
+      "qid": "test_pt2_query_824",
+      "adaptive_ms": 2.451697,
+      "fixed_ms": 0.542438
+    },
+    {
+      "qid": "test_pt2_query_1575",
+      "fixed_ms": 0.706071,
+      "adaptive_ms": 2.03691
+    },
+    {
+      "qid": "test_pt2_query_1362",
+      "adaptive_ms": 1.757486,
+      "fixed_ms": 0.597809
+    },
+    {
+      "qid": "test_pt2_query_956",
+      "adaptive_ms": 2.098282,
+      "fixed_ms": 0.549619
+    },
+    {
+      "qid": "test_pt2_query_205",
+      "adaptive_ms": 1.791616,
+      "fixed_ms": 0.606729
+    },
+    {
+      "qid": "test_pt2_query_2016",
+      "adaptive_ms": 1.914729,
+      "fixed_ms": 0.584199
+    },
+    {
+      "qid": "test_pt2_query_1261",
+      "fixed_ms": 0.750101,
+      "adaptive_ms": 1.665265
+    },
+    {
+      "qid": "test_pt2_query_1311",
+      "fixed_ms": 0.716141,
+      "adaptive_ms": 1.659355
+    },
+    {
+      "qid": "test_pt2_query_1077",
+      "adaptive_ms": 1.795727,
+      "fixed_ms": 0.58916
+    },
+    {
+      "qid": "test_pt2_query_644",
+      "adaptive_ms": 1.768096,
+      "fixed_ms": 0.610039
+    },
+    {
+      "qid": "test_pt2_query_1738",
+      "adaptive_ms": 2.111852,
+      "fixed_ms": 0.561018
+    },
+    {
+      "qid": "test_pt2_query_1656",
+      "adaptive_ms": 1.866998,
+      "fixed_ms": 0.6042
+    },
+    {
+      "qid": "test_pt2_query_473",
+      "adaptive_ms": 1.839777,
+      "fixed_ms": 0.612119
+    },
+    {
+      "qid": "test_pt2_query_966",
+      "adaptive_ms": 2.438717,
+      "fixed_ms": 0.578689
+    },
+    {
+      "qid": "test_pt2_query_500",
+      "fixed_ms": 0.782182,
+      "adaptive_ms": 2.00945
+    },
+    {
+      "qid": "test_pt2_query_2348",
+      "fixed_ms": 0.766672,
+      "adaptive_ms": 1.696165
+    },
+    {
+      "qid": "test_pt2_query_1585",
+      "adaptive_ms": 2.443237,
+      "fixed_ms": 0.599649
+    },
+    {
+      "qid": "test_pt2_query_1183",
+      "adaptive_ms": 2.146492,
+      "fixed_ms": 0.58316
+    },
+    {
+      "qid": "test_pt2_query_1265",
+      "adaptive_ms": 2.160552,
+      "fixed_ms": 0.579978
+    },
+    {
+      "qid": "test_pt2_query_921",
+      "adaptive_ms": 1.817178,
+      "fixed_ms": 0.575839
+    },
+    {
+      "qid": "test_pt2_query_811",
+      "fixed_ms": 0.710341,
+      "adaptive_ms": 1.703925
+    },
+    {
+      "qid": "test_pt2_query_1655",
+      "adaptive_ms": 1.890469,
+      "fixed_ms": 0.881063
+    },
+    {
+      "qid": "test_pt2_query_1849",
+      "adaptive_ms": 2.263154,
+      "fixed_ms": 0.603029
+    },
+    {
+      "qid": "test_pt2_query_1014",
+      "fixed_ms": 0.707311,
+      "adaptive_ms": 2.01659
+    },
+    {
+      "qid": "test_pt2_query_819",
+      "adaptive_ms": 1.865109,
+      "fixed_ms": 0.606128
+    },
+    {
+      "qid": "test_pt2_query_626",
+      "adaptive_ms": 1.916978,
+      "fixed_ms": 0.580879
+    },
+    {
+      "qid": "test_pt2_query_2284",
+      "adaptive_ms": 1.874599,
+      "fixed_ms": 0.625039
+    },
+    {
+      "qid": "test_pt2_query_230",
+      "adaptive_ms": 2.209213,
+      "fixed_ms": 0.587129
+    },
+    {
+      "qid": "test_pt2_query_1000",
+      "fixed_ms": 0.686321,
+      "adaptive_ms": 1.760446
+    },
+    {
+      "qid": "test_pt2_query_1037",
+      "adaptive_ms": 1.825877,
+      "fixed_ms": 0.565408
+    },
+    {
+      "qid": "test_pt2_query_2214",
+      "adaptive_ms": 2.175973,
+      "fixed_ms": 0.564258
+    },
+    {
+      "qid": "test_pt2_query_455",
+      "fixed_ms": 0.850663,
+      "adaptive_ms": 1.768007
+    },
+    {
+      "qid": "test_pt2_query_2521",
+      "adaptive_ms": 1.868818,
+      "fixed_ms": 0.578919
+    },
+    {
+      "qid": "test_pt2_query_539",
+      "fixed_ms": 0.811252,
+      "adaptive_ms": 2.00714
+    },
+    {
+      "qid": "test_pt2_query_591",
+      "fixed_ms": 0.753811,
+      "adaptive_ms": 1.723775
+    },
+    {
+      "qid": "test_pt2_query_445",
+      "fixed_ms": 0.816023,
+      "adaptive_ms": 2.023
+    },
+    {
+      "qid": "test_pt2_query_1888",
+      "adaptive_ms": 1.933389,
+      "fixed_ms": 0.61734
+    },
+    {
+      "qid": "test_pt2_query_609",
+      "fixed_ms": 0.794521,
+      "adaptive_ms": 1.717546
+    },
+    {
+      "qid": "test_pt2_query_1230",
+      "fixed_ms": 0.752102,
+      "adaptive_ms": 1.711566
+    },
+    {
+      "qid": "test_pt2_query_1466",
+      "fixed_ms": 0.786162,
+      "adaptive_ms": 1.644915
+    },
+    {
+      "qid": "test_pt2_query_10",
+      "fixed_ms": 0.653209,
+      "adaptive_ms": 1.948909
+    },
+    {
+      "qid": "test_pt2_query_1809",
+      "adaptive_ms": 1.93622,
+      "fixed_ms": 0.615179
+    },
+    {
+      "qid": "test_pt2_query_2239",
+      "fixed_ms": 0.746002,
+      "adaptive_ms": 1.698815
+    },
+    {
+      "qid": "test_pt2_query_845",
+      "fixed_ms": 0.809992,
+      "adaptive_ms": 2.057051
+    },
+    {
+      "qid": "test_pt2_query_721",
+      "adaptive_ms": 1.910138,
+      "fixed_ms": 0.602509
+    },
+    {
+      "qid": "test_pt2_query_458",
+      "adaptive_ms": 1.900149,
+      "fixed_ms": 0.591209
+    },
+    {
+      "qid": "test_pt2_query_2204",
+      "fixed_ms": 0.801972,
+      "adaptive_ms": 1.693075
+    },
+    {
+      "qid": "test_pt2_query_1737",
+      "adaptive_ms": 1.851418,
+      "fixed_ms": 0.632939
+    },
+    {
+      "qid": "test_pt2_query_2379",
+      "adaptive_ms": 2.200654,
+      "fixed_ms": 0.625459
+    },
+    {
+      "qid": "test_pt2_query_1868",
+      "fixed_ms": 0.794162,
+      "adaptive_ms": 1.731345
+    },
+    {
+      "qid": "test_pt2_query_135",
+      "fixed_ms": 0.839102,
+      "adaptive_ms": 1.727347
+    },
+    {
+      "qid": "test_pt2_query_1252",
+      "adaptive_ms": 1.871058,
+      "fixed_ms": 0.593829
+    },
+    {
+      "qid": "test_pt2_query_2188",
+      "fixed_ms": 0.839713,
+      "adaptive_ms": 1.768906
+    },
+    {
+      "qid": "test_pt2_query_495",
+      "fixed_ms": 0.812022,
+      "adaptive_ms": 1.767117
+    },
+    {
+      "qid": "test_pt2_query_1966",
+      "fixed_ms": 0.813381,
+      "adaptive_ms": 1.726636
+    },
+    {
+      "qid": "test_pt2_query_316",
+      "adaptive_ms": 3.581775,
+      "fixed_ms": 0.955094
+    },
+    {
+      "qid": "test_pt2_query_1022",
+      "adaptive_ms": 2.588899,
+      "fixed_ms": 0.60386
+    },
+    {
+      "qid": "test_pt2_query_2034",
+      "fixed_ms": 0.934713,
+      "adaptive_ms": 2.170223
+    },
+    {
+      "qid": "test_pt2_query_1944",
+      "fixed_ms": 0.917973,
+      "adaptive_ms": 1.787806
+    },
+    {
+      "qid": "test_pt2_query_1120",
+      "fixed_ms": 0.858023,
+      "adaptive_ms": 1.729736
+    },
+    {
+      "qid": "test_pt2_query_2359",
+      "adaptive_ms": 2.353366,
+      "fixed_ms": 0.563828
+    },
+    {
+      "qid": "test_pt2_query_2516",
+      "fixed_ms": 0.876443,
+      "adaptive_ms": 1.711306
+    },
+    {
+      "qid": "test_pt2_query_1257",
+      "adaptive_ms": 1.883278,
+      "fixed_ms": 0.573159
+    },
+    {
+      "qid": "test_pt2_query_137",
+      "fixed_ms": 0.753721,
+      "adaptive_ms": 2.054991
+    },
+    {
+      "qid": "test_pt2_query_1154",
+      "fixed_ms": 0.726531,
+      "adaptive_ms": 1.702476
+    },
+    {
+      "qid": "test_pt2_query_2132",
+      "fixed_ms": 0.750382,
+      "adaptive_ms": 2.372255
+    },
+    {
+      "qid": "test_pt2_query_1592",
+      "fixed_ms": 0.759162,
+      "adaptive_ms": 1.680935
+    },
+    {
+      "qid": "test_pt2_query_840",
+      "fixed_ms": 0.835152,
+      "adaptive_ms": 1.723056
+    },
+    {
+      "qid": "test_pt2_query_416",
+      "adaptive_ms": 1.866579,
+      "fixed_ms": 0.67541
+    },
+    {
+      "qid": "test_pt2_query_1906",
+      "fixed_ms": 0.731931,
+      "adaptive_ms": 1.700396
+    },
+    {
+      "qid": "test_pt2_query_1941",
+      "adaptive_ms": 1.817587,
+      "fixed_ms": 0.581998
+    },
+    {
+      "qid": "test_pt2_query_2454",
+      "fixed_ms": 0.776892,
+      "adaptive_ms": 1.693636
+    },
+    {
+      "qid": "test_pt2_query_843",
+      "fixed_ms": 0.782522,
+      "adaptive_ms": 1.724376
+    },
+    {
+      "qid": "test_pt2_query_794",
+      "adaptive_ms": 1.811087,
+      "fixed_ms": 0.580218
+    },
+    {
+      "qid": "test_pt2_query_1244",
+      "fixed_ms": 0.756272,
+      "adaptive_ms": 1.698996
+    },
+    {
+      "qid": "test_pt2_query_270",
+      "fixed_ms": 0.753051,
+      "adaptive_ms": 1.741067
+    },
+    {
+      "qid": "test_pt2_query_477",
+      "fixed_ms": 0.798991,
+      "adaptive_ms": 1.673085
+    },
+    {
+      "qid": "test_pt2_query_2089",
+      "adaptive_ms": 1.972501,
+      "fixed_ms": 0.605809
+    },
+    {
+      "qid": "test_pt2_query_1058",
+      "adaptive_ms": 2.200852,
+      "fixed_ms": 0.573829
+    },
+    {
+      "qid": "test_pt2_query_733",
+      "fixed_ms": 0.854083,
+      "adaptive_ms": 2.036211
+    },
+    {
+      "qid": "test_pt2_query_1819",
+      "fixed_ms": 0.873613,
+      "adaptive_ms": 1.782597
+    },
+    {
+      "qid": "test_pt2_query_438",
+      "fixed_ms": 0.827352,
+      "adaptive_ms": 1.684096
+    },
+    {
+      "qid": "test_pt2_query_669",
+      "fixed_ms": 0.725081,
+      "adaptive_ms": 1.723306
+    },
+    {
+      "qid": "test_pt2_query_1721",
+      "adaptive_ms": 1.768216,
+      "fixed_ms": 0.603539
+    },
+    {
+      "qid": "test_pt2_query_1201",
+      "adaptive_ms": 1.807028,
+      "fixed_ms": 0.649599
+    },
+    {
+      "qid": "test_pt2_query_2524",
+      "fixed_ms": 0.767131,
+      "adaptive_ms": 1.740637
+    },
+    {
+      "qid": "test_pt2_query_1427",
+      "adaptive_ms": 1.851987,
+      "fixed_ms": 0.599469
+    },
+    {
+      "qid": "test_pt2_query_129",
+      "adaptive_ms": 1.759477,
+      "fixed_ms": 0.618669
+    },
+    {
+      "qid": "test_pt2_query_530",
+      "adaptive_ms": 1.776387,
+      "fixed_ms": 0.61569
+    },
+    {
+      "qid": "test_pt2_query_1522",
+      "fixed_ms": 0.74928,
+      "adaptive_ms": 1.708176
+    },
+    {
+      "qid": "test_pt2_query_1358",
+      "fixed_ms": 0.749102,
+      "adaptive_ms": 1.677245
+    },
+    {
+      "qid": "test_pt2_query_589",
+      "fixed_ms": 0.769291,
+      "adaptive_ms": 2.029461
+    },
+    {
+      "qid": "test_pt2_query_649",
+      "fixed_ms": 0.750301,
+      "adaptive_ms": 1.717556
+    },
+    {
+      "qid": "test_pt2_query_2065",
+      "adaptive_ms": 1.793538,
+      "fixed_ms": 0.610489
+    },
+    {
+      "qid": "test_pt2_query_703",
+      "adaptive_ms": 1.842677,
+      "fixed_ms": 0.574689
+    },
+    {
+      "qid": "test_pt2_query_1067",
+      "adaptive_ms": 2.075571,
+      "fixed_ms": 0.600529
+    },
+    {
+      "qid": "test_pt2_query_1511",
+      "adaptive_ms": 1.801248,
+      "fixed_ms": 0.586828
+    },
+    {
+      "qid": "test_pt2_query_2157",
+      "adaptive_ms": 1.916939,
+      "fixed_ms": 0.573099
+    },
+    {
+      "qid": "test_pt2_query_1961",
+      "fixed_ms": 0.67573,
+      "adaptive_ms": 1.720776
+    },
+    {
+      "qid": "test_pt2_query_2006",
+      "fixed_ms": 0.727691,
+      "adaptive_ms": 1.660905
+    },
+    {
+      "qid": "test_pt2_query_479",
+      "fixed_ms": 0.742701,
+      "adaptive_ms": 2.003691
+    },
+    {
+      "qid": "test_pt2_query_382",
+      "adaptive_ms": 2.262053,
+      "fixed_ms": 0.56478
+    },
+    {
+      "qid": "test_pt2_query_862",
+      "fixed_ms": 0.762341,
+      "adaptive_ms": 1.717335
+    },
+    {
+      "qid": "test_pt2_query_1672",
+      "fixed_ms": 0.747092,
+      "adaptive_ms": 1.695715
+    },
+    {
+      "qid": "test_pt2_query_1045",
+      "adaptive_ms": 1.775376,
+      "fixed_ms": 0.630739
+    },
+    {
+      "qid": "test_pt2_query_1523",
+      "fixed_ms": 0.729602,
+      "adaptive_ms": 1.725656
+    },
+    {
+      "qid": "test_pt2_query_1573",
+      "adaptive_ms": 2.093032,
+      "fixed_ms": 0.595908
+    },
+    {
+      "qid": "test_pt2_query_1212",
+      "fixed_ms": 0.756031,
+      "adaptive_ms": 1.712377
+    },
+    {
+      "qid": "test_pt2_query_312",
+      "fixed_ms": 0.767401,
+      "adaptive_ms": 1.693845
+    },
+    {
+      "qid": "test_pt2_query_2332",
+      "adaptive_ms": 1.858678,
+      "fixed_ms": 0.59626
+    },
+    {
+      "qid": "test_pt2_query_5",
+      "adaptive_ms": 2.05132,
+      "fixed_ms": 0.59482
+    },
+    {
+      "qid": "test_pt2_query_2398",
+      "fixed_ms": 0.765121,
+      "adaptive_ms": 1.671695
+    },
+    {
+      "qid": "test_pt2_query_2441",
+      "adaptive_ms": 1.834327,
+      "fixed_ms": 0.62852
+    },
+    {
+      "qid": "test_pt2_query_2433",
+      "fixed_ms": 0.780032,
+      "adaptive_ms": 1.690726
+    },
+    {
+      "qid": "test_pt2_query_1182",
+      "fixed_ms": 0.740221,
+      "adaptive_ms": 1.685435
+    },
+    {
+      "qid": "test_pt2_query_7",
+      "adaptive_ms": 1.769446,
+      "fixed_ms": 0.55758
+    },
+    {
+      "qid": "test_pt2_query_1024",
+      "adaptive_ms": 1.775396,
+      "fixed_ms": 0.566238
+    },
+    {
+      "qid": "test_pt2_query_927",
+      "fixed_ms": 0.823023,
+      "adaptive_ms": 1.788847
+    },
+    {
+      "qid": "test_pt2_query_1808",
+      "fixed_ms": 0.775182,
+      "adaptive_ms": 1.687855
+    },
+    {
+      "qid": "test_pt2_query_2406",
+      "fixed_ms": 0.741101,
+      "adaptive_ms": 1.685805
+    },
+    {
+      "qid": "test_pt2_query_667",
+      "fixed_ms": 0.719802,
+      "adaptive_ms": 2.03344
+    },
+    {
+      "qid": "test_pt2_query_1399",
+      "adaptive_ms": 1.909399,
+      "fixed_ms": 0.575689
+    },
+    {
+      "qid": "test_pt2_query_676",
+      "fixed_ms": 0.780451,
+      "adaptive_ms": 1.989091
+    },
+    {
+      "qid": "test_pt2_query_1468",
+      "fixed_ms": 0.781631,
+      "adaptive_ms": 1.691605
+    },
+    {
+      "qid": "test_pt2_query_1415",
+      "fixed_ms": 0.772683,
+      "adaptive_ms": 2.03369
+    },
+    {
+      "qid": "test_pt2_query_1774",
+      "adaptive_ms": 1.845927,
+      "fixed_ms": 0.60831
+    },
+    {
+      "qid": "test_pt2_query_868",
+      "fixed_ms": 0.70433,
+      "adaptive_ms": 1.688526
+    },
+    {
+      "qid": "test_pt2_query_1687",
+      "fixed_ms": 0.709011,
+      "adaptive_ms": 2.01981
+    },
+    {
+      "qid": "test_pt2_query_1350",
+      "fixed_ms": 0.749372,
+      "adaptive_ms": 2.05509
+    },
+    {
+      "qid": "test_pt2_query_1044",
+      "fixed_ms": 0.711432,
+      "adaptive_ms": 1.703575
+    },
+    {
+      "qid": "test_pt2_query_2265",
+      "fixed_ms": 0.786022,
+      "adaptive_ms": 1.703065
+    },
+    {
+      "qid": "test_pt2_query_1165",
+      "fixed_ms": 0.697141,
+      "adaptive_ms": 1.660535
+    },
+    {
+      "qid": "test_pt2_query_1643",
+      "adaptive_ms": 1.862868,
+      "fixed_ms": 0.60216
+    },
+    {
+      "qid": "test_pt2_query_1595",
+      "fixed_ms": 0.785071,
+      "adaptive_ms": 2.034
+    },
+    {
+      "qid": "test_pt2_query_946",
+      "fixed_ms": 0.792483,
+      "adaptive_ms": 1.691215
+    },
+    {
+      "qid": "test_pt2_query_785",
+      "fixed_ms": 0.772162,
+      "adaptive_ms": 1.99454
+    },
+    {
+      "qid": "test_pt2_query_693",
+      "fixed_ms": 0.72713,
+      "adaptive_ms": 1.755308
+    },
+    {
+      "qid": "test_pt2_query_2540",
+      "adaptive_ms": 1.830017,
+      "fixed_ms": 0.561868
+    },
+    {
+      "qid": "test_pt2_query_2274",
+      "adaptive_ms": 1.752896,
+      "fixed_ms": 0.60492
+    },
+    {
+      "qid": "test_pt2_query_1108",
+      "adaptive_ms": 1.814897,
+      "fixed_ms": 0.598279
+    },
+    {
+      "qid": "test_pt2_query_1027",
+      "fixed_ms": 0.756832,
+      "adaptive_ms": 2.00626
+    },
+    {
+      "qid": "test_pt2_query_1803",
+      "fixed_ms": 0.751771,
+      "adaptive_ms": 1.646645
+    },
+    {
+      "qid": "test_pt2_query_1628",
+      "fixed_ms": 0.763891,
+      "adaptive_ms": 1.713497
+    },
+    {
+      "qid": "test_pt2_query_1253",
+      "adaptive_ms": 1.729256,
+      "fixed_ms": 0.603438
+    },
+    {
+      "qid": "test_pt2_query_1369",
+      "adaptive_ms": 1.781656,
+      "fixed_ms": 0.6378
+    },
+    {
+      "qid": "test_pt2_query_1937",
+      "fixed_ms": 0.717391,
+      "adaptive_ms": 2.033121
+    },
+    {
+      "qid": "test_pt2_query_1411",
+      "adaptive_ms": 2.140012,
+      "fixed_ms": 0.588218
+    },
+    {
+      "qid": "test_pt2_query_935",
+      "adaptive_ms": 2.156523,
+      "fixed_ms": 0.606639
+    },
+    {
+      "qid": "test_pt2_query_950",
+      "adaptive_ms": 1.881768,
+      "fixed_ms": 0.59426
+    },
+    {
+      "qid": "test_pt2_query_912",
+      "adaptive_ms": 2.073481,
+      "fixed_ms": 0.579829
+    },
+    {
+      "qid": "test_pt2_query_332",
+      "fixed_ms": 0.769731,
+      "adaptive_ms": 1.683095
+    },
+    {
+      "qid": "test_pt2_query_341",
+      "fixed_ms": 0.746271,
+      "adaptive_ms": 1.671505
+    },
+    {
+      "qid": "test_pt2_query_1277",
+      "fixed_ms": 0.777832,
+      "adaptive_ms": 2.064671
+    },
+    {
+      "qid": "test_pt2_query_1241",
+      "fixed_ms": 0.740341,
+      "adaptive_ms": 1.683015
+    },
+    {
+      "qid": "test_pt2_query_1609",
+      "fixed_ms": 0.706142,
+      "adaptive_ms": 1.660534
+    },
+    {
+      "qid": "test_pt2_query_901",
+      "adaptive_ms": 2.231595,
+      "fixed_ms": 0.564818
+    },
+    {
+      "qid": "test_pt2_query_1533",
+      "fixed_ms": 0.775821,
+      "adaptive_ms": 1.788008
+    },
+    {
+      "qid": "test_pt2_query_2288",
+      "adaptive_ms": 2.134421,
+      "fixed_ms": 0.613219
+    },
+    {
+      "qid": "test_pt2_query_120",
+      "fixed_ms": 0.788853,
+      "adaptive_ms": 1.666675
+    },
+    {
+      "qid": "test_pt2_query_2545",
+      "adaptive_ms": 1.993869,
+      "fixed_ms": 0.61792
+    },
+    {
+      "qid": "test_pt2_query_378",
+      "adaptive_ms": 1.930279,
+      "fixed_ms": 0.60239
+    },
+    {
+      "qid": "test_pt2_query_2343",
+      "fixed_ms": 0.799291,
+      "adaptive_ms": 1.762167
+    },
+    {
+      "qid": "test_pt2_query_568",
+      "adaptive_ms": 1.830887,
+      "fixed_ms": 0.567079
+    },
+    {
+      "qid": "test_pt2_query_2226",
+      "fixed_ms": 0.763691,
+      "adaptive_ms": 1.684566
+    },
+    {
+      "qid": "test_pt2_query_1923",
+      "adaptive_ms": 1.905659,
+      "fixed_ms": 0.572568
+    },
+    {
+      "qid": "test_pt2_query_40",
+      "fixed_ms": 0.692821,
+      "adaptive_ms": 1.721896
+    },
+    {
+      "qid": "test_pt2_query_2326",
+      "adaptive_ms": 2.190723,
+      "fixed_ms": 0.583289
+    },
+    {
+      "qid": "test_pt2_query_2081",
+      "fixed_ms": 0.743471,
+      "adaptive_ms": 1.676725
+    },
+    {
+      "qid": "test_pt2_query_2071",
+      "adaptive_ms": 1.802657,
+      "fixed_ms": 0.60777
+    },
+    {
+      "qid": "test_pt2_query_2376",
+      "fixed_ms": 0.68835,
+      "adaptive_ms": 1.727575
+    },
+    {
+      "qid": "test_pt2_query_2169",
+      "adaptive_ms": 2.169693,
+      "fixed_ms": 0.568098
+    },
+    {
+      "qid": "test_pt2_query_222",
+      "fixed_ms": 0.766042,
+      "adaptive_ms": 1.717876
+    },
+    {
+      "qid": "test_pt2_query_2470",
+      "adaptive_ms": 1.830387,
+      "fixed_ms": 0.60298
+    },
+    {
+      "qid": "test_pt2_query_104",
+      "fixed_ms": 0.657419,
+      "adaptive_ms": 2.01478
+    },
+    {
+      "qid": "test_pt2_query_1883",
+      "fixed_ms": 0.753742,
+      "adaptive_ms": 2.00683
+    },
+    {
+      "qid": "test_pt2_query_1899",
+      "adaptive_ms": 1.759246,
+      "fixed_ms": 0.58393
+    },
+    {
+      "qid": "test_pt2_query_1826",
+      "adaptive_ms": 1.898198,
+      "fixed_ms": 0.648709
+    },
+    {
+      "qid": "test_pt2_query_887",
+      "fixed_ms": 0.729051,
+      "adaptive_ms": 1.703226
+    },
+    {
+      "qid": "test_pt2_query_1444",
+      "adaptive_ms": 1.824317,
+      "fixed_ms": 0.61009
+    },
+    {
+      "qid": "test_pt2_query_882",
+      "adaptive_ms": 1.797477,
+      "fixed_ms": 0.610898
+    },
+    {
+      "qid": "test_pt2_query_1352",
+      "fixed_ms": 0.780233,
+      "adaptive_ms": 2.092211
+    },
+    {
+      "qid": "test_pt2_query_2056",
+      "adaptive_ms": 1.823347,
+      "fixed_ms": 0.569689
+    },
+    {
+      "qid": "test_pt2_query_974",
+      "adaptive_ms": 1.788777,
+      "fixed_ms": 0.611079
+    },
+    {
+      "qid": "test_pt2_query_961",
+      "adaptive_ms": 2.110782,
+      "fixed_ms": 0.570618
+    },
+    {
+      "qid": "test_pt2_query_124",
+      "adaptive_ms": 1.883039,
+      "fixed_ms": 0.612059
+    },
+    {
+      "qid": "test_pt2_query_1662",
+      "fixed_ms": 0.719471,
+      "adaptive_ms": 1.686705
+    },
+    {
+      "qid": "test_pt2_query_1823",
+      "adaptive_ms": 1.884728,
+      "fixed_ms": 0.626589
+    },
+    {
+      "qid": "test_pt2_query_2255",
+      "adaptive_ms": 2.134413,
+      "fixed_ms": 0.570108
+    },
+    {
+      "qid": "test_pt2_query_1887",
+      "fixed_ms": 0.762241,
+      "adaptive_ms": 1.771868
+    },
+    {
+      "qid": "test_pt2_query_713",
+      "adaptive_ms": 1.914438,
+      "fixed_ms": 0.608419
+    },
+    {
+      "qid": "test_pt2_query_989",
+      "fixed_ms": 0.715601,
+      "adaptive_ms": 1.678896
+    },
+    {
+      "qid": "test_pt2_query_1334",
+      "adaptive_ms": 1.774006,
+      "fixed_ms": 0.578529
+    },
+    {
+      "qid": "test_pt2_query_58",
+      "fixed_ms": 0.668009,
+      "adaptive_ms": 2.072201
+    },
+    {
+      "qid": "test_pt2_query_1380",
+      "adaptive_ms": 2.167713,
+      "fixed_ms": 0.613069
+    },
+    {
+      "qid": "test_pt2_query_1597",
+      "fixed_ms": 0.760922,
+      "adaptive_ms": 1.680245
+    },
+    {
+      "qid": "test_pt2_query_2318",
+      "fixed_ms": 0.735571,
+      "adaptive_ms": 1.702295
+    },
+    {
+      "qid": "test_pt2_query_1598",
+      "adaptive_ms": 1.89144,
+      "fixed_ms": 0.601628
+    }
+  ],
+  "median_ms": {
+    "fixed_ms": 0.6810255000000001,
+    "adaptive_ms": 1.8229825000000002
+  }
+}
